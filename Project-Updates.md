@@ -1,3 +1,7 @@
+## September 7th, 2026
+
+First prototype build was completed in June 2026. The system now boots linux successfully. I am now working on troubleshooting a few open issues while making updates to the Yocto Project repository. 
+
 ## April 23rd, 2026:
 
 Decided to have JLC PCB build the bare board. Confirmed production files for order.
